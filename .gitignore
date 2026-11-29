@@ -1,0 +1,22 @@
+# --- Secrets (NEVER commit) -------------------------------------------------
+# Local API keys. Copy src\config_local.example.py to src\config_local.py
+# and fill it in; this file must stay out of the repository.
+src/config_local.py
+
+# --- Runtime data (generated, contains local file paths) --------------------
+# SQLite inventory, logs, reports, review queue, decisions.
+# Safe to delete; the scripts rebuild it.
+data/
+
+# --- Python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- OS junk ------------------------------------------------------------------
+Thumbs.db
+desktop.ini
+.DS_Store
